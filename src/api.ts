@@ -92,11 +92,72 @@ export function formatTime(unixMs: number): string {
   }
 }
 
+// ── Local Path Resolver for Markdown/HTML Embedded Media ─────────────────────
+function resolveLocalPath(rawSrc: string, baseDir: string): string | null {
+  const trimmed = rawSrc.trim();
+  if (!trimmed) return null;
+  const lower = trimmed.toLowerCase();
+  if (
+    lower.startsWith("http://") ||
+    lower.startsWith("https://") ||
+    lower.startsWith("data:") ||
+    lower.startsWith("blob:") ||
+    lower.startsWith("//")
+  ) {
+    return null;
+  }
+
+  // Strip ?query / #hash and decode URI-encoded spaces/CJK characters
+  let cleaned = trimmed.split(/[?#]/, 1)[0];
+  try {
+    cleaned = decodeURIComponent(cleaned);
+  } catch {
+    // Keep original if malformed percent-encoding
+  }
+
+  // Handle file:///D:/path or file://D:/path
+  if (/^file:\/\//i.test(cleaned)) {
+    cleaned = cleaned.replace(/^file:\/\/\/?/i, "");
+  }
+
+  // Normalize slashes
+  const normBase = baseDir.replace(/\//g, "\\").replace(/\\+$/, "");
+  const normSrc = cleaned.replace(/\//g, "\\");
+
+  let combined: string;
+  if (/^[A-Za-z]:\\/.test(normSrc) || normSrc.startsWith("\\\\")) {
+    combined = normSrc;
+  } else if (/^[A-Za-z]:/.test(normSrc)) {
+    combined = normSrc.slice(0, 2) + "\\" + normSrc.slice(2);
+  } else if (normSrc.startsWith("\\") && /^[A-Za-z]:/.test(normBase)) {
+    combined = normBase.slice(0, 2) + normSrc;
+  } else {
+    combined = normBase ? `${normBase}\\${normSrc}` : normSrc;
+  }
+
+  // Resolve "." and ".." segments cleanly on Windows paths
+  const driveMatch = /^([A-Za-z]:)\\(.*)$/.exec(combined);
+  if (!driveMatch) return combined;
+  const drive = driveMatch[1];
+  const parts = driveMatch[2].split("\\");
+  const stack: string[] = [];
+  for (const part of parts) {
+    if (!part || part === ".") continue;
+    if (part === "..") {
+      if (stack.length > 0) stack.pop();
+    } else {
+      stack.push(part);
+    }
+  }
+  return `${drive}\\${stack.join("\\")}`;
+}
+
 // ── HTML Sanitizer (Zero-Dependency DOMParser) ───────────────────────────────
 const BLOCKED_TAGS = "script,iframe,object,embed,form,base,meta,link";
 const URL_ATTRS = new Set(["href", "src", "xlink:href", "action", "formaction"]);
+const MEDIA_TAGS = new Set(["IMG", "VIDEO", "AUDIO", "SOURCE"]);
 
-export function sanitizeHtml(html: string): string {
+export function sanitizeHtml(html: string, baseDir?: string): string {
   if (!html) return "";
   const doc = new DOMParser().parseFromString(html, "text/html");
   doc.querySelectorAll(BLOCKED_TAGS).forEach((el) => el.remove());
@@ -115,6 +176,13 @@ export function sanitizeHtml(html: string): string {
           (val.startsWith("data:") && !val.startsWith("data:image/"))
         ) {
           el.removeAttribute(attr.name);
+          continue;
+        }
+        if (baseDir && name === "src" && MEDIA_TAGS.has(el.tagName)) {
+          const resolved = resolveLocalPath(attr.value, baseDir);
+          if (resolved) {
+            el.setAttribute("src", localFileUrl(resolved));
+          }
         }
       }
     }

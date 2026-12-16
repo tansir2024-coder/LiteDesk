@@ -35,7 +35,7 @@ import {
   Table2,
   WrapText,
 } from "lucide-react";
-import { api, formatSize, renderMarkdownWithMath, sanitizeHtml } from "../api";
+import { api, dirname, formatSize, renderMarkdownWithMath, sanitizeHtml } from "../api";
 import { useAppContext } from "../context";
 import {
   buildCompletionSources,
@@ -536,8 +536,8 @@ export const CodeEditorPanel: React.FC<IDockviewPanelProps<FilePanelParams>> = (
 
   const renderedMarkdown = useMemo(() => {
     if (!isMarkdown || previewMode === "source") return "";
-    return sanitizeHtml(renderMarkdownWithMath(docContent));
-  }, [isMarkdown, previewMode, docContent]);
+    return sanitizeHtml(renderMarkdownWithMath(docContent), dirname(path));
+  }, [isMarkdown, previewMode, docContent, path]);
 
   const htmlSrcDoc = useMemo(() => {
     if (!isHtml || previewMode === "source") return "";

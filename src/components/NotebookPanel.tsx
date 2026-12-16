@@ -777,7 +777,7 @@ export const NotebookPanel: React.FC<IDockviewPanelProps<FilePanelParams>> = ({ 
                       }
                       dangerouslySetInnerHTML={{
                         __html: cell.source.trim()
-                          ? sanitizeHtml(renderMarkdownWithMath(cell.source))
+                          ? sanitizeHtml(renderMarkdownWithMath(cell.source), dirname(path))
                           : '<span style="color: var(--text-faint); font-size: 12px;">双击编辑 Markdown...</span>',
                       }}
                     />
