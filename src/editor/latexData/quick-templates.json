@@ -1,0 +1,67 @@
+[
+  {
+    "label": "aligned 多行推导",
+    "detail": "\\begin{aligned} … \\end{aligned}",
+    "snippet": "$$\n\\begin{aligned}\n\t${1:y} &= ${2:f(x)} \\\\\n\t${3:z} &= ${4:g(x)}\n\\end{aligned}\n$$"
+  },
+  {
+    "label": "pmatrix 圆括号矩阵",
+    "detail": "\\begin{pmatrix} … \\end{pmatrix}",
+    "snippet": "$$\n\\begin{pmatrix}\n\t${1:a} & ${2:b} \\\\\n\t${3:c} & ${4:d}\n\\end{pmatrix}\n$$"
+  },
+  {
+    "label": "bmatrix 方括号矩阵",
+    "detail": "\\begin{bmatrix} … \\end{bmatrix}",
+    "snippet": "$$\n\\begin{bmatrix}\n\t${1:a} & ${2:b} \\\\\n\t${3:c} & ${4:d}\n\\end{bmatrix}\n$$"
+  },
+  {
+    "label": "vmatrix 行列式",
+    "detail": "\\begin{vmatrix} … \\end{vmatrix}",
+    "snippet": "$$\n\\begin{vmatrix}\n\t${1:a} & ${2:b} \\\\\n\t${3:c} & ${4:d}\n\\end{vmatrix}\n$$"
+  },
+  {
+    "label": "cases 分段函数",
+    "detail": "\\begin{cases} … \\end{cases}",
+    "snippet": "$$\n${1:f}(x) = \\begin{cases}\n\t${2:a}, & ${3:x > 0} \\\\\n\t${4:b}, & ${5:x \\le 0}\n\\end{cases}\n$$"
+  },
+  {
+    "label": "向量 \\vec",
+    "detail": "\\vec{v}",
+    "snippet": "\\vec{${1:v}}$0"
+  },
+  {
+    "label": "范数 \\|x\\|",
+    "detail": "\\left\\| x \\right\\|",
+    "snippet": "\\left\\| ${1:x} \\right\\|$0"
+  },
+  {
+    "label": "内积 \\langle x, y \\rangle",
+    "detail": "\\langle x, y \\rangle",
+    "snippet": "\\langle ${1:x}, ${2:y} \\rangle$0"
+  },
+  {
+    "label": "求和 \\sum",
+    "detail": "\\sum_{i=1}^{n}",
+    "snippet": "\\sum_{${1:i=1}}^{${2:n}} ${3:a_i}$0"
+  },
+  {
+    "label": "积分 \\int",
+    "detail": "\\int_{a}^{b} f(x) dx",
+    "snippet": "\\int_{${1:a}}^{${2:b}} ${3:f(x)}\\,dx$0"
+  },
+  {
+    "label": "导数 \\frac{dy}{dx}",
+    "detail": "导数 / 偏导",
+    "snippet": "\\frac{d${1:y}}{d${2:x}}$0"
+  },
+  {
+    "label": "偏导 \\frac{\\partial f}{\\partial x}",
+    "detail": "偏导数",
+    "snippet": "\\frac{\\partial ${1:f}}{\\partial ${2:x}}$0"
+  },
+  {
+    "label": "独立公式块",
+    "detail": "$$ … $$",
+    "snippet": "$$\n${1}\n$$"
+  }
+]

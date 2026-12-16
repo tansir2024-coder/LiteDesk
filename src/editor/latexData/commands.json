@@ -1,0 +1,3990 @@
+[
+ {
+  "name": "AA",
+  "detail": ""
+ },
+ {
+  "name": "AE",
+  "detail": ""
+ },
+ {
+  "name": "Alpha",
+  "detail": ""
+ },
+ {
+  "name": "And",
+  "detail": ""
+ },
+ {
+  "name": "Bbb",
+  "detail": ""
+ },
+ {
+  "name": "Bbbk",
+  "detail": ""
+ },
+ {
+  "name": "Beta",
+  "detail": ""
+ },
+ {
+  "name": "Big",
+  "detail": ""
+ },
+ {
+  "name": "Bigg",
+  "detail": ""
+ },
+ {
+  "name": "Biggl",
+  "detail": ""
+ },
+ {
+  "name": "Biggm",
+  "detail": ""
+ },
+ {
+  "name": "Biggr",
+  "detail": ""
+ },
+ {
+  "name": "Bigl",
+  "detail": ""
+ },
+ {
+  "name": "Bigm",
+  "detail": ""
+ },
+ {
+  "name": "Bigr",
+  "detail": ""
+ },
+ {
+  "name": "Box",
+  "detail": ""
+ },
+ {
+  "name": "Bra",
+  "detail": ""
+ },
+ {
+  "name": "Braket",
+  "detail": ""
+ },
+ {
+  "name": "Bumpeq",
+  "detail": ""
+ },
+ {
+  "name": "Cap",
+  "detail": ""
+ },
+ {
+  "name": "Chi",
+  "detail": ""
+ },
+ {
+  "name": "Colonapprox",
+  "detail": ""
+ },
+ {
+  "name": "Coloneq",
+  "detail": ""
+ },
+ {
+  "name": "Coloneqq",
+  "detail": ""
+ },
+ {
+  "name": "Colonsim",
+  "detail": ""
+ },
+ {
+  "name": "Complex",
+  "detail": ""
+ },
+ {
+  "name": "Cup",
+  "detail": ""
+ },
+ {
+  "name": "Dagger",
+  "detail": ""
+ },
+ {
+  "name": "Darr",
+  "detail": ""
+ },
+ {
+  "name": "Delta",
+  "detail": "Δ"
+ },
+ {
+  "name": "Diamond",
+  "detail": ""
+ },
+ {
+  "name": "Doteq",
+  "detail": ""
+ },
+ {
+  "name": "Downarrow",
+  "detail": ""
+ },
+ {
+  "name": "Epsilon",
+  "detail": ""
+ },
+ {
+  "name": "Eqcolon",
+  "detail": ""
+ },
+ {
+  "name": "Eqqcolon",
+  "detail": ""
+ },
+ {
+  "name": "Eta",
+  "detail": ""
+ },
+ {
+  "name": "Finv",
+  "detail": ""
+ },
+ {
+  "name": "Game",
+  "detail": ""
+ },
+ {
+  "name": "Gamma",
+  "detail": "Γ"
+ },
+ {
+  "name": "Harr",
+  "detail": ""
+ },
+ {
+  "name": "Im",
+  "detail": ""
+ },
+ {
+  "name": "Iota",
+  "detail": ""
+ },
+ {
+  "name": "Join",
+  "detail": ""
+ },
+ {
+  "name": "KaTeX",
+  "detail": ""
+ },
+ {
+  "name": "Kappa",
+  "detail": ""
+ },
+ {
+  "name": "Ket",
+  "detail": ""
+ },
+ {
+  "name": "LaTeX",
+  "detail": ""
+ },
+ {
+  "name": "Lambda",
+  "detail": "Λ"
+ },
+ {
+  "name": "Larr",
+  "detail": ""
+ },
+ {
+  "name": "Leftarrow",
+  "detail": "⇐"
+ },
+ {
+  "name": "Leftrightarrow",
+  "detail": "⇔"
+ },
+ {
+  "name": "Lleftarrow",
+  "detail": ""
+ },
+ {
+  "name": "Longleftarrow",
+  "detail": ""
+ },
+ {
+  "name": "Longleftrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "Longrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "Lrarr",
+  "detail": ""
+ },
+ {
+  "name": "Lsh",
+  "detail": ""
+ },
+ {
+  "name": "Mu",
+  "detail": ""
+ },
+ {
+  "name": "Nu",
+  "detail": ""
+ },
+ {
+  "name": "OE",
+  "detail": ""
+ },
+ {
+  "name": "Omega",
+  "detail": "Ω"
+ },
+ {
+  "name": "Omicron",
+  "detail": ""
+ },
+ {
+  "name": "Overrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "Phi",
+  "detail": "Φ"
+ },
+ {
+  "name": "Pi",
+  "detail": "Π"
+ },
+ {
+  "name": "Pr",
+  "detail": ""
+ },
+ {
+  "name": "Psi",
+  "detail": "Ψ"
+ },
+ {
+  "name": "Rarr",
+  "detail": ""
+ },
+ {
+  "name": "Re",
+  "detail": ""
+ },
+ {
+  "name": "Reals",
+  "detail": ""
+ },
+ {
+  "name": "Relbar",
+  "detail": ""
+ },
+ {
+  "name": "Rho",
+  "detail": ""
+ },
+ {
+  "name": "Rightarrow",
+  "detail": "⇒"
+ },
+ {
+  "name": "Rrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "Rsh",
+  "detail": ""
+ },
+ {
+  "name": "Set",
+  "detail": ""
+ },
+ {
+  "name": "Sigma",
+  "detail": "Σ"
+ },
+ {
+  "name": "Subset",
+  "detail": ""
+ },
+ {
+  "name": "Supset",
+  "detail": ""
+ },
+ {
+  "name": "Tau",
+  "detail": ""
+ },
+ {
+  "name": "TeX",
+  "detail": ""
+ },
+ {
+  "name": "TextOrMath",
+  "detail": ""
+ },
+ {
+  "name": "Theta",
+  "detail": "Θ"
+ },
+ {
+  "name": "Uarr",
+  "detail": ""
+ },
+ {
+  "name": "Uparrow",
+  "detail": ""
+ },
+ {
+  "name": "Updownarrow",
+  "detail": ""
+ },
+ {
+  "name": "Upsilon",
+  "detail": "Υ"
+ },
+ {
+  "name": "Vdash",
+  "detail": ""
+ },
+ {
+  "name": "Vert",
+  "detail": ""
+ },
+ {
+  "name": "Vvdash",
+  "detail": ""
+ },
+ {
+  "name": "Xi",
+  "detail": "Ξ"
+ },
+ {
+  "name": "Zeta",
+  "detail": ""
+ },
+ {
+  "name": "aa",
+  "detail": ""
+ },
+ {
+  "name": "above",
+  "detail": ""
+ },
+ {
+  "name": "abovefrac",
+  "detail": ""
+ },
+ {
+  "name": "acute",
+  "detail": ""
+ },
+ {
+  "name": "ae",
+  "detail": ""
+ },
+ {
+  "name": "alef",
+  "detail": ""
+ },
+ {
+  "name": "alefsym",
+  "detail": ""
+ },
+ {
+  "name": "aleph",
+  "detail": ""
+ },
+ {
+  "name": "allowbreak",
+  "detail": ""
+ },
+ {
+  "name": "alpha",
+  "detail": "α"
+ },
+ {
+  "name": "amalg",
+  "detail": ""
+ },
+ {
+  "name": "angl",
+  "detail": ""
+ },
+ {
+  "name": "angle",
+  "detail": ""
+ },
+ {
+  "name": "angln",
+  "detail": ""
+ },
+ {
+  "name": "approx",
+  "detail": "≈"
+ },
+ {
+  "name": "approxcolon",
+  "detail": ""
+ },
+ {
+  "name": "approxcoloncolon",
+  "detail": ""
+ },
+ {
+  "name": "approxeq",
+  "detail": ""
+ },
+ {
+  "name": "arccos",
+  "detail": ""
+ },
+ {
+  "name": "arcctg",
+  "detail": ""
+ },
+ {
+  "name": "arcsin",
+  "detail": ""
+ },
+ {
+  "name": "arctan",
+  "detail": ""
+ },
+ {
+  "name": "arctg",
+  "detail": ""
+ },
+ {
+  "name": "arg",
+  "detail": ""
+ },
+ {
+  "name": "argmax",
+  "detail": ""
+ },
+ {
+  "name": "argmin",
+  "detail": ""
+ },
+ {
+  "name": "arraystretch",
+  "detail": ""
+ },
+ {
+  "name": "ast",
+  "detail": ""
+ },
+ {
+  "name": "asymp",
+  "detail": ""
+ },
+ {
+  "name": "atop",
+  "detail": ""
+ },
+ {
+  "name": "atopfrac",
+  "detail": ""
+ },
+ {
+  "name": "backepsilon",
+  "detail": ""
+ },
+ {
+  "name": "backprime",
+  "detail": ""
+ },
+ {
+  "name": "backsim",
+  "detail": ""
+ },
+ {
+  "name": "backsimeq",
+  "detail": ""
+ },
+ {
+  "name": "backslash",
+  "detail": ""
+ },
+ {
+  "name": "bar",
+  "detail": "平均值 / 上划线"
+ },
+ {
+  "name": "barwedge",
+  "detail": ""
+ },
+ {
+  "name": "bcancel",
+  "detail": ""
+ },
+ {
+  "name": "because",
+  "detail": ""
+ },
+ {
+  "name": "begin",
+  "detail": "环境开始"
+ },
+ {
+  "name": "begingroup",
+  "detail": ""
+ },
+ {
+  "name": "beta",
+  "detail": "β"
+ },
+ {
+  "name": "beth",
+  "detail": ""
+ },
+ {
+  "name": "between",
+  "detail": ""
+ },
+ {
+  "name": "bf",
+  "detail": ""
+ },
+ {
+  "name": "bgroup",
+  "detail": ""
+ },
+ {
+  "name": "big",
+  "detail": ""
+ },
+ {
+  "name": "bigcap",
+  "detail": "∩"
+ },
+ {
+  "name": "bigcirc",
+  "detail": ""
+ },
+ {
+  "name": "bigcup",
+  "detail": "∪"
+ },
+ {
+  "name": "bigg",
+  "detail": ""
+ },
+ {
+  "name": "biggl",
+  "detail": ""
+ },
+ {
+  "name": "biggm",
+  "detail": ""
+ },
+ {
+  "name": "biggr",
+  "detail": ""
+ },
+ {
+  "name": "bigl",
+  "detail": ""
+ },
+ {
+  "name": "bigm",
+  "detail": ""
+ },
+ {
+  "name": "bigodot",
+  "detail": ""
+ },
+ {
+  "name": "bigoplus",
+  "detail": ""
+ },
+ {
+  "name": "bigotimes",
+  "detail": ""
+ },
+ {
+  "name": "bigr",
+  "detail": ""
+ },
+ {
+  "name": "bigsqcup",
+  "detail": ""
+ },
+ {
+  "name": "bigstar",
+  "detail": ""
+ },
+ {
+  "name": "bigtriangledown",
+  "detail": ""
+ },
+ {
+  "name": "bigtriangleup",
+  "detail": ""
+ },
+ {
+  "name": "biguplus",
+  "detail": ""
+ },
+ {
+  "name": "bigvee",
+  "detail": ""
+ },
+ {
+  "name": "bigwedge",
+  "detail": ""
+ },
+ {
+  "name": "binom",
+  "detail": ""
+ },
+ {
+  "name": "blacklozenge",
+  "detail": ""
+ },
+ {
+  "name": "blacksquare",
+  "detail": ""
+ },
+ {
+  "name": "blacktriangle",
+  "detail": ""
+ },
+ {
+  "name": "blacktriangledown",
+  "detail": ""
+ },
+ {
+  "name": "blacktriangleleft",
+  "detail": ""
+ },
+ {
+  "name": "blacktriangleright",
+  "detail": ""
+ },
+ {
+  "name": "blue",
+  "detail": ""
+ },
+ {
+  "name": "blueA",
+  "detail": ""
+ },
+ {
+  "name": "blueB",
+  "detail": ""
+ },
+ {
+  "name": "blueC",
+  "detail": ""
+ },
+ {
+  "name": "blueD",
+  "detail": ""
+ },
+ {
+  "name": "blueE",
+  "detail": ""
+ },
+ {
+  "name": "bm",
+  "detail": ""
+ },
+ {
+  "name": "bmod",
+  "detail": ""
+ },
+ {
+  "name": "bold",
+  "detail": ""
+ },
+ {
+  "name": "boldsymbol",
+  "detail": ""
+ },
+ {
+  "name": "bot",
+  "detail": ""
+ },
+ {
+  "name": "bowtie",
+  "detail": ""
+ },
+ {
+  "name": "boxdot",
+  "detail": ""
+ },
+ {
+  "name": "boxed",
+  "detail": ""
+ },
+ {
+  "name": "boxminus",
+  "detail": ""
+ },
+ {
+  "name": "boxplus",
+  "detail": ""
+ },
+ {
+  "name": "boxtimes",
+  "detail": ""
+ },
+ {
+  "name": "bra",
+  "detail": ""
+ },
+ {
+  "name": "brace",
+  "detail": ""
+ },
+ {
+  "name": "bracefrac",
+  "detail": ""
+ },
+ {
+  "name": "brack",
+  "detail": ""
+ },
+ {
+  "name": "brackfrac",
+  "detail": ""
+ },
+ {
+  "name": "braket",
+  "detail": ""
+ },
+ {
+  "name": "breve",
+  "detail": ""
+ },
+ {
+  "name": "bull",
+  "detail": ""
+ },
+ {
+  "name": "bullet",
+  "detail": ""
+ },
+ {
+  "name": "bumpeq",
+  "detail": ""
+ },
+ {
+  "name": "cal",
+  "detail": ""
+ },
+ {
+  "name": "cancel",
+  "detail": ""
+ },
+ {
+  "name": "cap",
+  "detail": "∩"
+ },
+ {
+  "name": "cdleft",
+  "detail": ""
+ },
+ {
+  "name": "cdleftarrow",
+  "detail": ""
+ },
+ {
+  "name": "cdlongequal",
+  "detail": ""
+ },
+ {
+  "name": "cdot",
+  "detail": "·"
+ },
+ {
+  "name": "cdotp",
+  "detail": ""
+ },
+ {
+  "name": "cdots",
+  "detail": "···"
+ },
+ {
+  "name": "cdparent",
+  "detail": ""
+ },
+ {
+  "name": "cdright",
+  "detail": ""
+ },
+ {
+  "name": "cdrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "centerdot",
+  "detail": ""
+ },
+ {
+  "name": "cfrac",
+  "detail": "连分数"
+ },
+ {
+  "name": "ch",
+  "detail": ""
+ },
+ {
+  "name": "char",
+  "detail": ""
+ },
+ {
+  "name": "check",
+  "detail": ""
+ },
+ {
+  "name": "checkmark",
+  "detail": ""
+ },
+ {
+  "name": "chi",
+  "detail": "χ"
+ },
+ {
+  "name": "choose",
+  "detail": ""
+ },
+ {
+  "name": "circ",
+  "detail": "°"
+ },
+ {
+  "name": "circeq",
+  "detail": ""
+ },
+ {
+  "name": "circlearrowleft",
+  "detail": ""
+ },
+ {
+  "name": "circlearrowright",
+  "detail": ""
+ },
+ {
+  "name": "circledR",
+  "detail": ""
+ },
+ {
+  "name": "circledS",
+  "detail": ""
+ },
+ {
+  "name": "circledast",
+  "detail": ""
+ },
+ {
+  "name": "circledcirc",
+  "detail": ""
+ },
+ {
+  "name": "circleddash",
+  "detail": ""
+ },
+ {
+  "name": "clap",
+  "detail": ""
+ },
+ {
+  "name": "clubs",
+  "detail": ""
+ },
+ {
+  "name": "clubsuit",
+  "detail": ""
+ },
+ {
+  "name": "cnums",
+  "detail": ""
+ },
+ {
+  "name": "colon",
+  "detail": ""
+ },
+ {
+  "name": "colonapprox",
+  "detail": ""
+ },
+ {
+  "name": "coloncolon",
+  "detail": ""
+ },
+ {
+  "name": "coloncolonapprox",
+  "detail": ""
+ },
+ {
+  "name": "coloncolonequals",
+  "detail": ""
+ },
+ {
+  "name": "coloncolonminus",
+  "detail": ""
+ },
+ {
+  "name": "coloncolonsim",
+  "detail": ""
+ },
+ {
+  "name": "coloneq",
+  "detail": ""
+ },
+ {
+  "name": "coloneqq",
+  "detail": ""
+ },
+ {
+  "name": "colonequals",
+  "detail": ""
+ },
+ {
+  "name": "colonminus",
+  "detail": ""
+ },
+ {
+  "name": "colonsim",
+  "detail": ""
+ },
+ {
+  "name": "color",
+  "detail": ""
+ },
+ {
+  "name": "colorbox",
+  "detail": ""
+ },
+ {
+  "name": "complement",
+  "detail": ""
+ },
+ {
+  "name": "cong",
+  "detail": ""
+ },
+ {
+  "name": "coprod",
+  "detail": ""
+ },
+ {
+  "name": "copyright",
+  "detail": ""
+ },
+ {
+  "name": "cos",
+  "detail": ""
+ },
+ {
+  "name": "cosec",
+  "detail": ""
+ },
+ {
+  "name": "cosh",
+  "detail": ""
+ },
+ {
+  "name": "cot",
+  "detail": ""
+ },
+ {
+  "name": "cotg",
+  "detail": ""
+ },
+ {
+  "name": "coth",
+  "detail": ""
+ },
+ {
+  "name": "cr",
+  "detail": ""
+ },
+ {
+  "name": "csc",
+  "detail": ""
+ },
+ {
+  "name": "ctg",
+  "detail": ""
+ },
+ {
+  "name": "cth",
+  "detail": ""
+ },
+ {
+  "name": "cup",
+  "detail": "∪"
+ },
+ {
+  "name": "curlyeqprec",
+  "detail": ""
+ },
+ {
+  "name": "curlyeqsucc",
+  "detail": ""
+ },
+ {
+  "name": "curlyvee",
+  "detail": ""
+ },
+ {
+  "name": "curlywedge",
+  "detail": ""
+ },
+ {
+  "name": "curvearrowleft",
+  "detail": ""
+ },
+ {
+  "name": "curvearrowright",
+  "detail": ""
+ },
+ {
+  "name": "dArr",
+  "detail": ""
+ },
+ {
+  "name": "dag",
+  "detail": ""
+ },
+ {
+  "name": "dagger",
+  "detail": ""
+ },
+ {
+  "name": "daleth",
+  "detail": ""
+ },
+ {
+  "name": "darr",
+  "detail": ""
+ },
+ {
+  "name": "dashleftarrow",
+  "detail": ""
+ },
+ {
+  "name": "dashrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "dashv",
+  "detail": ""
+ },
+ {
+  "name": "dbinom",
+  "detail": ""
+ },
+ {
+  "name": "dblcolon",
+  "detail": ""
+ },
+ {
+  "name": "ddag",
+  "detail": ""
+ },
+ {
+  "name": "ddagger",
+  "detail": ""
+ },
+ {
+  "name": "ddddot",
+  "detail": ""
+ },
+ {
+  "name": "dddot",
+  "detail": ""
+ },
+ {
+  "name": "ddot",
+  "detail": ""
+ },
+ {
+  "name": "ddots",
+  "detail": "⋱"
+ },
+ {
+  "name": "def",
+  "detail": ""
+ },
+ {
+  "name": "deg",
+  "detail": ""
+ },
+ {
+  "name": "degree",
+  "detail": ""
+ },
+ {
+  "name": "delta",
+  "detail": "δ"
+ },
+ {
+  "name": "det",
+  "detail": ""
+ },
+ {
+  "name": "dfrac",
+  "detail": "行间分数"
+ },
+ {
+  "name": "diagdown",
+  "detail": ""
+ },
+ {
+  "name": "diagup",
+  "detail": ""
+ },
+ {
+  "name": "diamond",
+  "detail": ""
+ },
+ {
+  "name": "diamonds",
+  "detail": ""
+ },
+ {
+  "name": "diamondsuit",
+  "detail": ""
+ },
+ {
+  "name": "digamma",
+  "detail": ""
+ },
+ {
+  "name": "dim",
+  "detail": ""
+ },
+ {
+  "name": "displaystyle",
+  "detail": ""
+ },
+ {
+  "name": "div",
+  "detail": "division"
+ },
+ {
+  "name": "divideontimes",
+  "detail": ""
+ },
+ {
+  "name": "dot",
+  "detail": ""
+ },
+ {
+  "name": "doteq",
+  "detail": ""
+ },
+ {
+  "name": "doteqdot",
+  "detail": ""
+ },
+ {
+  "name": "dotplus",
+  "detail": ""
+ },
+ {
+  "name": "dots",
+  "detail": ""
+ },
+ {
+  "name": "dotsb",
+  "detail": ""
+ },
+ {
+  "name": "dotsc",
+  "detail": ""
+ },
+ {
+  "name": "dotsi",
+  "detail": ""
+ },
+ {
+  "name": "dotsm",
+  "detail": ""
+ },
+ {
+  "name": "dotso",
+  "detail": ""
+ },
+ {
+  "name": "dotsx",
+  "detail": ""
+ },
+ {
+  "name": "doublebarwedge",
+  "detail": ""
+ },
+ {
+  "name": "doublecap",
+  "detail": ""
+ },
+ {
+  "name": "doublecup",
+  "detail": ""
+ },
+ {
+  "name": "downarrow",
+  "detail": ""
+ },
+ {
+  "name": "downdownarrows",
+  "detail": ""
+ },
+ {
+  "name": "downharpoonleft",
+  "detail": ""
+ },
+ {
+  "name": "downharpoonright",
+  "detail": ""
+ },
+ {
+  "name": "edef",
+  "detail": ""
+ },
+ {
+  "name": "egroup",
+  "detail": ""
+ },
+ {
+  "name": "ell",
+  "detail": ""
+ },
+ {
+  "name": "emph",
+  "detail": ""
+ },
+ {
+  "name": "empty",
+  "detail": ""
+ },
+ {
+  "name": "emptyset",
+  "detail": ""
+ },
+ {
+  "name": "end",
+  "detail": "环境结束"
+ },
+ {
+  "name": "endgroup",
+  "detail": ""
+ },
+ {
+  "name": "enskip",
+  "detail": ""
+ },
+ {
+  "name": "enspace",
+  "detail": ""
+ },
+ {
+  "name": "epsilon",
+  "detail": "ϵ"
+ },
+ {
+  "name": "eqcirc",
+  "detail": ""
+ },
+ {
+  "name": "eqcolon",
+  "detail": ""
+ },
+ {
+  "name": "eqqcolon",
+  "detail": ""
+ },
+ {
+  "name": "eqsim",
+  "detail": ""
+ },
+ {
+  "name": "eqslantgtr",
+  "detail": ""
+ },
+ {
+  "name": "eqslantless",
+  "detail": ""
+ },
+ {
+  "name": "equalscolon",
+  "detail": ""
+ },
+ {
+  "name": "equalscoloncolon",
+  "detail": ""
+ },
+ {
+  "name": "equiv",
+  "detail": "≡"
+ },
+ {
+  "name": "errmessage",
+  "detail": ""
+ },
+ {
+  "name": "eta",
+  "detail": "η"
+ },
+ {
+  "name": "eth",
+  "detail": ""
+ },
+ {
+  "name": "exist",
+  "detail": ""
+ },
+ {
+  "name": "exists",
+  "detail": "∃"
+ },
+ {
+  "name": "exp",
+  "detail": ""
+ },
+ {
+  "name": "expandafter",
+  "detail": ""
+ },
+ {
+  "name": "fallingdotseq",
+  "detail": ""
+ },
+ {
+  "name": "fbox",
+  "detail": ""
+ },
+ {
+  "name": "fcolorbox",
+  "detail": ""
+ },
+ {
+  "name": "flat",
+  "detail": ""
+ },
+ {
+  "name": "footnotesize",
+  "detail": ""
+ },
+ {
+  "name": "forall",
+  "detail": "∀"
+ },
+ {
+  "name": "frac",
+  "detail": "分数"
+ },
+ {
+  "name": "frak",
+  "detail": ""
+ },
+ {
+  "name": "frown",
+  "detail": ""
+ },
+ {
+  "name": "futurelet",
+  "detail": ""
+ },
+ {
+  "name": "gamma",
+  "detail": "γ"
+ },
+ {
+  "name": "gcd",
+  "detail": ""
+ },
+ {
+  "name": "gdef",
+  "detail": ""
+ },
+ {
+  "name": "ge",
+  "detail": ""
+ },
+ {
+  "name": "genfrac",
+  "detail": ""
+ },
+ {
+  "name": "geq",
+  "detail": "≥"
+ },
+ {
+  "name": "geqq",
+  "detail": ""
+ },
+ {
+  "name": "geqslant",
+  "detail": ""
+ },
+ {
+  "name": "gets",
+  "detail": ""
+ },
+ {
+  "name": "gg",
+  "detail": ""
+ },
+ {
+  "name": "ggg",
+  "detail": ""
+ },
+ {
+  "name": "gggtr",
+  "detail": ""
+ },
+ {
+  "name": "gimel",
+  "detail": ""
+ },
+ {
+  "name": "global",
+  "detail": ""
+ },
+ {
+  "name": "gnapprox",
+  "detail": ""
+ },
+ {
+  "name": "gneq",
+  "detail": ""
+ },
+ {
+  "name": "gneqq",
+  "detail": ""
+ },
+ {
+  "name": "gnsim",
+  "detail": ""
+ },
+ {
+  "name": "goldA",
+  "detail": ""
+ },
+ {
+  "name": "goldB",
+  "detail": ""
+ },
+ {
+  "name": "goldC",
+  "detail": ""
+ },
+ {
+  "name": "goldD",
+  "detail": ""
+ },
+ {
+  "name": "goldE",
+  "detail": ""
+ },
+ {
+  "name": "grave",
+  "detail": ""
+ },
+ {
+  "name": "gray",
+  "detail": ""
+ },
+ {
+  "name": "grayA",
+  "detail": ""
+ },
+ {
+  "name": "grayB",
+  "detail": ""
+ },
+ {
+  "name": "grayC",
+  "detail": ""
+ },
+ {
+  "name": "grayD",
+  "detail": ""
+ },
+ {
+  "name": "grayE",
+  "detail": ""
+ },
+ {
+  "name": "grayF",
+  "detail": ""
+ },
+ {
+  "name": "grayG",
+  "detail": ""
+ },
+ {
+  "name": "grayH",
+  "detail": ""
+ },
+ {
+  "name": "grayI",
+  "detail": ""
+ },
+ {
+  "name": "green",
+  "detail": ""
+ },
+ {
+  "name": "greenA",
+  "detail": ""
+ },
+ {
+  "name": "greenB",
+  "detail": ""
+ },
+ {
+  "name": "greenC",
+  "detail": ""
+ },
+ {
+  "name": "greenD",
+  "detail": ""
+ },
+ {
+  "name": "greenE",
+  "detail": ""
+ },
+ {
+  "name": "gt",
+  "detail": ""
+ },
+ {
+  "name": "gtrapprox",
+  "detail": ""
+ },
+ {
+  "name": "gtrdot",
+  "detail": ""
+ },
+ {
+  "name": "gtreqless",
+  "detail": ""
+ },
+ {
+  "name": "gtreqqless",
+  "detail": ""
+ },
+ {
+  "name": "gtrless",
+  "detail": ""
+ },
+ {
+  "name": "gtrsim",
+  "detail": ""
+ },
+ {
+  "name": "gvertneqq",
+  "detail": ""
+ },
+ {
+  "name": "hArr",
+  "detail": ""
+ },
+ {
+  "name": "harr",
+  "detail": ""
+ },
+ {
+  "name": "hat",
+  "detail": "估计量 / 帽子"
+ },
+ {
+  "name": "hbar",
+  "detail": ""
+ },
+ {
+  "name": "hbox",
+  "detail": ""
+ },
+ {
+  "name": "hdashline",
+  "detail": ""
+ },
+ {
+  "name": "hearts",
+  "detail": ""
+ },
+ {
+  "name": "heartsuit",
+  "detail": ""
+ },
+ {
+  "name": "hline",
+  "detail": ""
+ },
+ {
+  "name": "hom",
+  "detail": ""
+ },
+ {
+  "name": "hookleftarrow",
+  "detail": ""
+ },
+ {
+  "name": "hookrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "hphantom",
+  "detail": ""
+ },
+ {
+  "name": "href",
+  "detail": ""
+ },
+ {
+  "name": "hskip",
+  "detail": ""
+ },
+ {
+  "name": "hslash",
+  "detail": ""
+ },
+ {
+  "name": "hspace",
+  "detail": ""
+ },
+ {
+  "name": "htmlClass",
+  "detail": ""
+ },
+ {
+  "name": "htmlData",
+  "detail": ""
+ },
+ {
+  "name": "htmlId",
+  "detail": ""
+ },
+ {
+  "name": "htmlStyle",
+  "detail": ""
+ },
+ {
+  "name": "idotsint",
+  "detail": ""
+ },
+ {
+  "name": "iff",
+  "detail": ""
+ },
+ {
+  "name": "iiiint",
+  "detail": ""
+ },
+ {
+  "name": "iiint",
+  "detail": "三重积分"
+ },
+ {
+  "name": "iint",
+  "detail": "二重积分"
+ },
+ {
+  "name": "image",
+  "detail": ""
+ },
+ {
+  "name": "imageof",
+  "detail": ""
+ },
+ {
+  "name": "imath",
+  "detail": ""
+ },
+ {
+  "name": "impliedby",
+  "detail": ""
+ },
+ {
+  "name": "implies",
+  "detail": ""
+ },
+ {
+  "name": "in",
+  "detail": "∈"
+ },
+ {
+  "name": "includegraphics",
+  "detail": ""
+ },
+ {
+  "name": "inf",
+  "detail": ""
+ },
+ {
+  "name": "infin",
+  "detail": ""
+ },
+ {
+  "name": "infty",
+  "detail": "∞"
+ },
+ {
+  "name": "injlim",
+  "detail": ""
+ },
+ {
+  "name": "int",
+  "detail": "积分"
+ },
+ {
+  "name": "intercal",
+  "detail": ""
+ },
+ {
+  "name": "intop",
+  "detail": ""
+ },
+ {
+  "name": "iota",
+  "detail": "ι"
+ },
+ {
+  "name": "isin",
+  "detail": ""
+ },
+ {
+  "name": "it",
+  "detail": ""
+ },
+ {
+  "name": "jmath",
+  "detail": ""
+ },
+ {
+  "name": "kaBlue",
+  "detail": ""
+ },
+ {
+  "name": "kaGreen",
+  "detail": ""
+ },
+ {
+  "name": "kappa",
+  "detail": "κ"
+ },
+ {
+  "name": "ker",
+  "detail": ""
+ },
+ {
+  "name": "kern",
+  "detail": ""
+ },
+ {
+  "name": "ket",
+  "detail": ""
+ },
+ {
+  "name": "lArr",
+  "detail": ""
+ },
+ {
+  "name": "lBrace",
+  "detail": ""
+ },
+ {
+  "name": "lVert",
+  "detail": ""
+ },
+ {
+  "name": "lambda",
+  "detail": "λ"
+ },
+ {
+  "name": "land",
+  "detail": ""
+ },
+ {
+  "name": "lang",
+  "detail": ""
+ },
+ {
+  "name": "langle",
+  "detail": ""
+ },
+ {
+  "name": "large",
+  "detail": ""
+ },
+ {
+  "name": "larr",
+  "detail": ""
+ },
+ {
+  "name": "lbrace",
+  "detail": ""
+ },
+ {
+  "name": "lbrack",
+  "detail": ""
+ },
+ {
+  "name": "lceil",
+  "detail": ""
+ },
+ {
+  "name": "ldotp",
+  "detail": ""
+ },
+ {
+  "name": "ldots",
+  "detail": ""
+ },
+ {
+  "name": "le",
+  "detail": ""
+ },
+ {
+  "name": "leadsto",
+  "detail": ""
+ },
+ {
+  "name": "left",
+  "detail": "自适应左括号"
+ },
+ {
+  "name": "leftarrow",
+  "detail": "←"
+ },
+ {
+  "name": "leftarrowtail",
+  "detail": ""
+ },
+ {
+  "name": "leftharpoondown",
+  "detail": ""
+ },
+ {
+  "name": "leftharpoonup",
+  "detail": ""
+ },
+ {
+  "name": "leftleftarrows",
+  "detail": ""
+ },
+ {
+  "name": "leftrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "leftrightarrows",
+  "detail": ""
+ },
+ {
+  "name": "leftrightharpoons",
+  "detail": ""
+ },
+ {
+  "name": "leftrightsquigarrow",
+  "detail": ""
+ },
+ {
+  "name": "leftthreetimes",
+  "detail": ""
+ },
+ {
+  "name": "leq",
+  "detail": "≤"
+ },
+ {
+  "name": "leqq",
+  "detail": ""
+ },
+ {
+  "name": "leqslant",
+  "detail": ""
+ },
+ {
+  "name": "lessapprox",
+  "detail": ""
+ },
+ {
+  "name": "lessdot",
+  "detail": ""
+ },
+ {
+  "name": "lesseqgtr",
+  "detail": ""
+ },
+ {
+  "name": "lesseqqgtr",
+  "detail": ""
+ },
+ {
+  "name": "lessgtr",
+  "detail": ""
+ },
+ {
+  "name": "lesssim",
+  "detail": ""
+ },
+ {
+  "name": "let",
+  "detail": ""
+ },
+ {
+  "name": "lfloor",
+  "detail": ""
+ },
+ {
+  "name": "lg",
+  "detail": ""
+ },
+ {
+  "name": "lgroup",
+  "detail": ""
+ },
+ {
+  "name": "lhd",
+  "detail": ""
+ },
+ {
+  "name": "lim",
+  "detail": "极限"
+ },
+ {
+  "name": "liminf",
+  "detail": ""
+ },
+ {
+  "name": "limits",
+  "detail": ""
+ },
+ {
+  "name": "limsup",
+  "detail": ""
+ },
+ {
+  "name": "ll",
+  "detail": ""
+ },
+ {
+  "name": "llap",
+  "detail": ""
+ },
+ {
+  "name": "llbracket",
+  "detail": ""
+ },
+ {
+  "name": "llcorner",
+  "detail": ""
+ },
+ {
+  "name": "lll",
+  "detail": ""
+ },
+ {
+  "name": "llless",
+  "detail": ""
+ },
+ {
+  "name": "lmoustache",
+  "detail": ""
+ },
+ {
+  "name": "ln",
+  "detail": ""
+ },
+ {
+  "name": "lnapprox",
+  "detail": ""
+ },
+ {
+  "name": "lneq",
+  "detail": ""
+ },
+ {
+  "name": "lneqq",
+  "detail": ""
+ },
+ {
+  "name": "lnot",
+  "detail": ""
+ },
+ {
+  "name": "lnsim",
+  "detail": ""
+ },
+ {
+  "name": "log",
+  "detail": ""
+ },
+ {
+  "name": "long",
+  "detail": ""
+ },
+ {
+  "name": "longleftarrow",
+  "detail": ""
+ },
+ {
+  "name": "longleftrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "longmapsto",
+  "detail": ""
+ },
+ {
+  "name": "longrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "looparrowleft",
+  "detail": ""
+ },
+ {
+  "name": "looparrowright",
+  "detail": ""
+ },
+ {
+  "name": "lor",
+  "detail": ""
+ },
+ {
+  "name": "lozenge",
+  "detail": ""
+ },
+ {
+  "name": "lparen",
+  "detail": ""
+ },
+ {
+  "name": "lq",
+  "detail": ""
+ },
+ {
+  "name": "lrArr",
+  "detail": ""
+ },
+ {
+  "name": "lrarr",
+  "detail": ""
+ },
+ {
+  "name": "lrcorner",
+  "detail": ""
+ },
+ {
+  "name": "lt",
+  "detail": ""
+ },
+ {
+  "name": "ltimes",
+  "detail": ""
+ },
+ {
+  "name": "lvert",
+  "detail": ""
+ },
+ {
+  "name": "lvertneqq",
+  "detail": ""
+ },
+ {
+  "name": "maltese",
+  "detail": ""
+ },
+ {
+  "name": "mapsto",
+  "detail": ""
+ },
+ {
+  "name": "maroonA",
+  "detail": ""
+ },
+ {
+  "name": "maroonB",
+  "detail": ""
+ },
+ {
+  "name": "maroonC",
+  "detail": ""
+ },
+ {
+  "name": "maroonD",
+  "detail": ""
+ },
+ {
+  "name": "maroonE",
+  "detail": ""
+ },
+ {
+  "name": "mathbb",
+  "detail": "黑板体（实数集等）"
+ },
+ {
+  "name": "mathbf",
+  "detail": "粗体"
+ },
+ {
+  "name": "mathbin",
+  "detail": ""
+ },
+ {
+  "name": "mathcal",
+  "detail": "花体（损失函数等）"
+ },
+ {
+  "name": "mathchoice",
+  "detail": ""
+ },
+ {
+  "name": "mathclap",
+  "detail": ""
+ },
+ {
+  "name": "mathclose",
+  "detail": ""
+ },
+ {
+  "name": "mathellipsis",
+  "detail": ""
+ },
+ {
+  "name": "mathfrak",
+  "detail": ""
+ },
+ {
+  "name": "mathinner",
+  "detail": ""
+ },
+ {
+  "name": "mathit",
+  "detail": ""
+ },
+ {
+  "name": "mathllap",
+  "detail": ""
+ },
+ {
+  "name": "mathnormal",
+  "detail": ""
+ },
+ {
+  "name": "mathop",
+  "detail": ""
+ },
+ {
+  "name": "mathopen",
+  "detail": ""
+ },
+ {
+  "name": "mathord",
+  "detail": ""
+ },
+ {
+  "name": "mathpunct",
+  "detail": ""
+ },
+ {
+  "name": "mathrel",
+  "detail": ""
+ },
+ {
+  "name": "mathring",
+  "detail": ""
+ },
+ {
+  "name": "mathrlap",
+  "detail": ""
+ },
+ {
+  "name": "mathrm",
+  "detail": "直立体"
+ },
+ {
+  "name": "mathscr",
+  "detail": ""
+ },
+ {
+  "name": "mathsf",
+  "detail": ""
+ },
+ {
+  "name": "mathsfit",
+  "detail": ""
+ },
+ {
+  "name": "mathsterling",
+  "detail": ""
+ },
+ {
+  "name": "mathstrut",
+  "detail": ""
+ },
+ {
+  "name": "mathtt",
+  "detail": ""
+ },
+ {
+  "name": "max",
+  "detail": ""
+ },
+ {
+  "name": "measuredangle",
+  "detail": ""
+ },
+ {
+  "name": "medspace",
+  "detail": ""
+ },
+ {
+  "name": "message",
+  "detail": ""
+ },
+ {
+  "name": "mho",
+  "detail": ""
+ },
+ {
+  "name": "mid",
+  "detail": "∣"
+ },
+ {
+  "name": "middle",
+  "detail": ""
+ },
+ {
+  "name": "min",
+  "detail": ""
+ },
+ {
+  "name": "mintA",
+  "detail": ""
+ },
+ {
+  "name": "mintB",
+  "detail": ""
+ },
+ {
+  "name": "mintC",
+  "detail": ""
+ },
+ {
+  "name": "minuscolon",
+  "detail": ""
+ },
+ {
+  "name": "minuscoloncolon",
+  "detail": ""
+ },
+ {
+  "name": "minuso",
+  "detail": ""
+ },
+ {
+  "name": "mkern",
+  "detail": ""
+ },
+ {
+  "name": "mod",
+  "detail": ""
+ },
+ {
+  "name": "models",
+  "detail": ""
+ },
+ {
+  "name": "mp",
+  "detail": ""
+ },
+ {
+  "name": "mskip",
+  "detail": ""
+ },
+ {
+  "name": "mu",
+  "detail": "μ"
+ },
+ {
+  "name": "multimap",
+  "detail": ""
+ },
+ {
+  "name": "nLeftarrow",
+  "detail": ""
+ },
+ {
+  "name": "nLeftrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "nRightarrow",
+  "detail": ""
+ },
+ {
+  "name": "nVDash",
+  "detail": ""
+ },
+ {
+  "name": "nVdash",
+  "detail": ""
+ },
+ {
+  "name": "nabla",
+  "detail": "梯度 / 散度 / 旋度算子"
+ },
+ {
+  "name": "natnums",
+  "detail": ""
+ },
+ {
+  "name": "natural",
+  "detail": ""
+ },
+ {
+  "name": "ncong",
+  "detail": ""
+ },
+ {
+  "name": "ne",
+  "detail": ""
+ },
+ {
+  "name": "nearrow",
+  "detail": ""
+ },
+ {
+  "name": "neg",
+  "detail": "¬"
+ },
+ {
+  "name": "negmedspace",
+  "detail": ""
+ },
+ {
+  "name": "negthickspace",
+  "detail": ""
+ },
+ {
+  "name": "negthinspace",
+  "detail": ""
+ },
+ {
+  "name": "neq",
+  "detail": "≠"
+ },
+ {
+  "name": "newcommand",
+  "detail": ""
+ },
+ {
+  "name": "newline",
+  "detail": ""
+ },
+ {
+  "name": "nexists",
+  "detail": ""
+ },
+ {
+  "name": "ngeq",
+  "detail": ""
+ },
+ {
+  "name": "ngeqq",
+  "detail": ""
+ },
+ {
+  "name": "ngeqslant",
+  "detail": ""
+ },
+ {
+  "name": "ngtr",
+  "detail": ""
+ },
+ {
+  "name": "ni",
+  "detail": ""
+ },
+ {
+  "name": "nleftarrow",
+  "detail": ""
+ },
+ {
+  "name": "nleftrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "nleq",
+  "detail": ""
+ },
+ {
+  "name": "nleqq",
+  "detail": ""
+ },
+ {
+  "name": "nleqslant",
+  "detail": ""
+ },
+ {
+  "name": "nless",
+  "detail": ""
+ },
+ {
+  "name": "nmid",
+  "detail": ""
+ },
+ {
+  "name": "nobreak",
+  "detail": ""
+ },
+ {
+  "name": "nobreakspace",
+  "detail": ""
+ },
+ {
+  "name": "noexpand",
+  "detail": ""
+ },
+ {
+  "name": "nolimits",
+  "detail": ""
+ },
+ {
+  "name": "nonumber",
+  "detail": ""
+ },
+ {
+  "name": "normalsize",
+  "detail": ""
+ },
+ {
+  "name": "not",
+  "detail": ""
+ },
+ {
+  "name": "notag",
+  "detail": ""
+ },
+ {
+  "name": "notin",
+  "detail": "∉"
+ },
+ {
+  "name": "notni",
+  "detail": ""
+ },
+ {
+  "name": "nparallel",
+  "detail": ""
+ },
+ {
+  "name": "nprec",
+  "detail": ""
+ },
+ {
+  "name": "npreceq",
+  "detail": ""
+ },
+ {
+  "name": "nrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "nshortmid",
+  "detail": ""
+ },
+ {
+  "name": "nshortparallel",
+  "detail": ""
+ },
+ {
+  "name": "nsim",
+  "detail": ""
+ },
+ {
+  "name": "nsubseteq",
+  "detail": ""
+ },
+ {
+  "name": "nsubseteqq",
+  "detail": ""
+ },
+ {
+  "name": "nsucc",
+  "detail": ""
+ },
+ {
+  "name": "nsucceq",
+  "detail": ""
+ },
+ {
+  "name": "nsupseteq",
+  "detail": ""
+ },
+ {
+  "name": "nsupseteqq",
+  "detail": ""
+ },
+ {
+  "name": "ntriangleleft",
+  "detail": ""
+ },
+ {
+  "name": "ntrianglelefteq",
+  "detail": ""
+ },
+ {
+  "name": "ntriangleright",
+  "detail": ""
+ },
+ {
+  "name": "ntrianglerighteq",
+  "detail": ""
+ },
+ {
+  "name": "nu",
+  "detail": "ν"
+ },
+ {
+  "name": "nvDash",
+  "detail": ""
+ },
+ {
+  "name": "nvdash",
+  "detail": ""
+ },
+ {
+  "name": "nwarrow",
+  "detail": ""
+ },
+ {
+  "name": "odot",
+  "detail": ""
+ },
+ {
+  "name": "oe",
+  "detail": ""
+ },
+ {
+  "name": "oiiint",
+  "detail": ""
+ },
+ {
+  "name": "oiint",
+  "detail": ""
+ },
+ {
+  "name": "oint",
+  "detail": "环路积分"
+ },
+ {
+  "name": "omega",
+  "detail": "ω"
+ },
+ {
+  "name": "omicron",
+  "detail": ""
+ },
+ {
+  "name": "ominus",
+  "detail": ""
+ },
+ {
+  "name": "operatorname",
+  "detail": ""
+ },
+ {
+  "name": "operatornamewithlimits",
+  "detail": ""
+ },
+ {
+  "name": "oplus",
+  "detail": ""
+ },
+ {
+  "name": "orange",
+  "detail": ""
+ },
+ {
+  "name": "ordinarycolon",
+  "detail": ""
+ },
+ {
+  "name": "origof",
+  "detail": ""
+ },
+ {
+  "name": "oslash",
+  "detail": ""
+ },
+ {
+  "name": "otimes",
+  "detail": ""
+ },
+ {
+  "name": "over",
+  "detail": ""
+ },
+ {
+  "name": "overbrace",
+  "detail": ""
+ },
+ {
+  "name": "overgroup",
+  "detail": ""
+ },
+ {
+  "name": "overleftarrow",
+  "detail": ""
+ },
+ {
+  "name": "overleftharpoon",
+  "detail": ""
+ },
+ {
+  "name": "overleftrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "overline",
+  "detail": ""
+ },
+ {
+  "name": "overlinesegment",
+  "detail": ""
+ },
+ {
+  "name": "overrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "overrightharpoon",
+  "detail": ""
+ },
+ {
+  "name": "overset",
+  "detail": ""
+ },
+ {
+  "name": "owns",
+  "detail": ""
+ },
+ {
+  "name": "parallel",
+  "detail": ""
+ },
+ {
+  "name": "partial",
+  "detail": "∂"
+ },
+ {
+  "name": "perp",
+  "detail": ""
+ },
+ {
+  "name": "phantom",
+  "detail": ""
+ },
+ {
+  "name": "phase",
+  "detail": ""
+ },
+ {
+  "name": "phi",
+  "detail": "φ"
+ },
+ {
+  "name": "pi",
+  "detail": "π"
+ },
+ {
+  "name": "pink",
+  "detail": ""
+ },
+ {
+  "name": "pitchfork",
+  "detail": ""
+ },
+ {
+  "name": "plim",
+  "detail": ""
+ },
+ {
+  "name": "plusmn",
+  "detail": ""
+ },
+ {
+  "name": "pm",
+  "detail": "±"
+ },
+ {
+  "name": "pmb",
+  "detail": ""
+ },
+ {
+  "name": "pmod",
+  "detail": ""
+ },
+ {
+  "name": "pod",
+  "detail": ""
+ },
+ {
+  "name": "pounds",
+  "detail": ""
+ },
+ {
+  "name": "prec",
+  "detail": ""
+ },
+ {
+  "name": "precapprox",
+  "detail": ""
+ },
+ {
+  "name": "preccurlyeq",
+  "detail": ""
+ },
+ {
+  "name": "preceq",
+  "detail": ""
+ },
+ {
+  "name": "precnapprox",
+  "detail": ""
+ },
+ {
+  "name": "precneqq",
+  "detail": ""
+ },
+ {
+  "name": "precnsim",
+  "detail": ""
+ },
+ {
+  "name": "precsim",
+  "detail": ""
+ },
+ {
+  "name": "prime",
+  "detail": "′"
+ },
+ {
+  "name": "prod",
+  "detail": "∏"
+ },
+ {
+  "name": "projlim",
+  "detail": ""
+ },
+ {
+  "name": "propto",
+  "detail": ""
+ },
+ {
+  "name": "providecommand",
+  "detail": ""
+ },
+ {
+  "name": "psi",
+  "detail": "ψ"
+ },
+ {
+  "name": "purple",
+  "detail": ""
+ },
+ {
+  "name": "purpleA",
+  "detail": ""
+ },
+ {
+  "name": "purpleB",
+  "detail": ""
+ },
+ {
+  "name": "purpleC",
+  "detail": ""
+ },
+ {
+  "name": "purpleD",
+  "detail": ""
+ },
+ {
+  "name": "purpleE",
+  "detail": ""
+ },
+ {
+  "name": "qquad",
+  "detail": ""
+ },
+ {
+  "name": "quad",
+  "detail": ""
+ },
+ {
+  "name": "rArr",
+  "detail": ""
+ },
+ {
+  "name": "rBrace",
+  "detail": ""
+ },
+ {
+  "name": "rVert",
+  "detail": ""
+ },
+ {
+  "name": "raisebox",
+  "detail": ""
+ },
+ {
+  "name": "rang",
+  "detail": ""
+ },
+ {
+  "name": "rangle",
+  "detail": ""
+ },
+ {
+  "name": "rarr",
+  "detail": ""
+ },
+ {
+  "name": "ratio",
+  "detail": ""
+ },
+ {
+  "name": "rbrace",
+  "detail": ""
+ },
+ {
+  "name": "rbrack",
+  "detail": ""
+ },
+ {
+  "name": "rceil",
+  "detail": ""
+ },
+ {
+  "name": "real",
+  "detail": ""
+ },
+ {
+  "name": "reals",
+  "detail": ""
+ },
+ {
+  "name": "red",
+  "detail": ""
+ },
+ {
+  "name": "redA",
+  "detail": ""
+ },
+ {
+  "name": "redB",
+  "detail": ""
+ },
+ {
+  "name": "redC",
+  "detail": ""
+ },
+ {
+  "name": "redD",
+  "detail": ""
+ },
+ {
+  "name": "redE",
+  "detail": ""
+ },
+ {
+  "name": "relax",
+  "detail": ""
+ },
+ {
+  "name": "relbar",
+  "detail": ""
+ },
+ {
+  "name": "renewcommand",
+  "detail": ""
+ },
+ {
+  "name": "restriction",
+  "detail": ""
+ },
+ {
+  "name": "rfloor",
+  "detail": ""
+ },
+ {
+  "name": "rgroup",
+  "detail": ""
+ },
+ {
+  "name": "rhd",
+  "detail": ""
+ },
+ {
+  "name": "rho",
+  "detail": "ρ"
+ },
+ {
+  "name": "right",
+  "detail": "自适应右括号"
+ },
+ {
+  "name": "rightarrow",
+  "detail": "→"
+ },
+ {
+  "name": "rightarrowtail",
+  "detail": ""
+ },
+ {
+  "name": "rightharpoondown",
+  "detail": ""
+ },
+ {
+  "name": "rightharpoonup",
+  "detail": ""
+ },
+ {
+  "name": "rightleftarrows",
+  "detail": ""
+ },
+ {
+  "name": "rightleftharpoons",
+  "detail": ""
+ },
+ {
+  "name": "rightrightarrows",
+  "detail": ""
+ },
+ {
+  "name": "rightsquigarrow",
+  "detail": ""
+ },
+ {
+  "name": "rightthreetimes",
+  "detail": ""
+ },
+ {
+  "name": "risingdotseq",
+  "detail": ""
+ },
+ {
+  "name": "rlap",
+  "detail": ""
+ },
+ {
+  "name": "rm",
+  "detail": ""
+ },
+ {
+  "name": "rmoustache",
+  "detail": ""
+ },
+ {
+  "name": "rparen",
+  "detail": ""
+ },
+ {
+  "name": "rq",
+  "detail": ""
+ },
+ {
+  "name": "rrbracket",
+  "detail": ""
+ },
+ {
+  "name": "rtimes",
+  "detail": ""
+ },
+ {
+  "name": "rule",
+  "detail": ""
+ },
+ {
+  "name": "rvert",
+  "detail": ""
+ },
+ {
+  "name": "scriptsize",
+  "detail": ""
+ },
+ {
+  "name": "sdot",
+  "detail": ""
+ },
+ {
+  "name": "searrow",
+  "detail": ""
+ },
+ {
+  "name": "sec",
+  "detail": ""
+ },
+ {
+  "name": "sect",
+  "detail": ""
+ },
+ {
+  "name": "set",
+  "detail": ""
+ },
+ {
+  "name": "setminus",
+  "detail": "∖"
+ },
+ {
+  "name": "sf",
+  "detail": ""
+ },
+ {
+  "name": "sh",
+  "detail": ""
+ },
+ {
+  "name": "sharp",
+  "detail": ""
+ },
+ {
+  "name": "shortmid",
+  "detail": ""
+ },
+ {
+  "name": "shortparallel",
+  "detail": ""
+ },
+ {
+  "name": "show",
+  "detail": ""
+ },
+ {
+  "name": "sigma",
+  "detail": "σ"
+ },
+ {
+  "name": "sim",
+  "detail": ""
+ },
+ {
+  "name": "simcolon",
+  "detail": ""
+ },
+ {
+  "name": "simcoloncolon",
+  "detail": ""
+ },
+ {
+  "name": "simeq",
+  "detail": ""
+ },
+ {
+  "name": "sin",
+  "detail": ""
+ },
+ {
+  "name": "sinh",
+  "detail": ""
+ },
+ {
+  "name": "sixptsize",
+  "detail": ""
+ },
+ {
+  "name": "small",
+  "detail": ""
+ },
+ {
+  "name": "smallfrown",
+  "detail": ""
+ },
+ {
+  "name": "smallint",
+  "detail": ""
+ },
+ {
+  "name": "smallsetminus",
+  "detail": ""
+ },
+ {
+  "name": "smallsmile",
+  "detail": ""
+ },
+ {
+  "name": "smash",
+  "detail": ""
+ },
+ {
+  "name": "smile",
+  "detail": ""
+ },
+ {
+  "name": "sout",
+  "detail": ""
+ },
+ {
+  "name": "space",
+  "detail": ""
+ },
+ {
+  "name": "spades",
+  "detail": ""
+ },
+ {
+  "name": "spadesuit",
+  "detail": ""
+ },
+ {
+  "name": "sphericalangle",
+  "detail": ""
+ },
+ {
+  "name": "sqcap",
+  "detail": ""
+ },
+ {
+  "name": "sqcup",
+  "detail": ""
+ },
+ {
+  "name": "sqrt",
+  "detail": "根号"
+ },
+ {
+  "name": "sqsubset",
+  "detail": ""
+ },
+ {
+  "name": "sqsubseteq",
+  "detail": ""
+ },
+ {
+  "name": "sqsupset",
+  "detail": ""
+ },
+ {
+  "name": "sqsupseteq",
+  "detail": ""
+ },
+ {
+  "name": "square",
+  "detail": ""
+ },
+ {
+  "name": "ss",
+  "detail": ""
+ },
+ {
+  "name": "stackrel",
+  "detail": ""
+ },
+ {
+  "name": "star",
+  "detail": ""
+ },
+ {
+  "name": "sub",
+  "detail": ""
+ },
+ {
+  "name": "sube",
+  "detail": ""
+ },
+ {
+  "name": "subset",
+  "detail": "⊂"
+ },
+ {
+  "name": "subseteq",
+  "detail": ""
+ },
+ {
+  "name": "subseteqq",
+  "detail": ""
+ },
+ {
+  "name": "subsetneq",
+  "detail": ""
+ },
+ {
+  "name": "subsetneqq",
+  "detail": ""
+ },
+ {
+  "name": "substack",
+  "detail": ""
+ },
+ {
+  "name": "succ",
+  "detail": ""
+ },
+ {
+  "name": "succapprox",
+  "detail": ""
+ },
+ {
+  "name": "succcurlyeq",
+  "detail": ""
+ },
+ {
+  "name": "succeq",
+  "detail": ""
+ },
+ {
+  "name": "succnapprox",
+  "detail": ""
+ },
+ {
+  "name": "succneqq",
+  "detail": ""
+ },
+ {
+  "name": "succnsim",
+  "detail": ""
+ },
+ {
+  "name": "succsim",
+  "detail": ""
+ },
+ {
+  "name": "sum",
+  "detail": "∑"
+ },
+ {
+  "name": "sup",
+  "detail": ""
+ },
+ {
+  "name": "supe",
+  "detail": ""
+ },
+ {
+  "name": "supset",
+  "detail": "⊃"
+ },
+ {
+  "name": "supseteq",
+  "detail": ""
+ },
+ {
+  "name": "supseteqq",
+  "detail": ""
+ },
+ {
+  "name": "supsetneq",
+  "detail": ""
+ },
+ {
+  "name": "supsetneqq",
+  "detail": ""
+ },
+ {
+  "name": "surd",
+  "detail": ""
+ },
+ {
+  "name": "swarrow",
+  "detail": ""
+ },
+ {
+  "name": "tag",
+  "detail": ""
+ },
+ {
+  "name": "tan",
+  "detail": ""
+ },
+ {
+  "name": "tanh",
+  "detail": ""
+ },
+ {
+  "name": "tau",
+  "detail": "τ"
+ },
+ {
+  "name": "tbinom",
+  "detail": ""
+ },
+ {
+  "name": "tealA",
+  "detail": ""
+ },
+ {
+  "name": "tealB",
+  "detail": ""
+ },
+ {
+  "name": "tealC",
+  "detail": ""
+ },
+ {
+  "name": "tealD",
+  "detail": ""
+ },
+ {
+  "name": "tealE",
+  "detail": ""
+ },
+ {
+  "name": "text",
+  "detail": "公式中的文本"
+ },
+ {
+  "name": "textasciicircum",
+  "detail": ""
+ },
+ {
+  "name": "textasciitilde",
+  "detail": ""
+ },
+ {
+  "name": "textbackslash",
+  "detail": ""
+ },
+ {
+  "name": "textbar",
+  "detail": ""
+ },
+ {
+  "name": "textbardbl",
+  "detail": ""
+ },
+ {
+  "name": "textbf",
+  "detail": ""
+ },
+ {
+  "name": "textbraceleft",
+  "detail": ""
+ },
+ {
+  "name": "textbraceright",
+  "detail": ""
+ },
+ {
+  "name": "textcircled",
+  "detail": ""
+ },
+ {
+  "name": "textcolor",
+  "detail": ""
+ },
+ {
+  "name": "textcopyright",
+  "detail": ""
+ },
+ {
+  "name": "textdagger",
+  "detail": ""
+ },
+ {
+  "name": "textdaggerdbl",
+  "detail": ""
+ },
+ {
+  "name": "textdegree",
+  "detail": ""
+ },
+ {
+  "name": "textdollar",
+  "detail": ""
+ },
+ {
+  "name": "textellipsis",
+  "detail": ""
+ },
+ {
+  "name": "textemdash",
+  "detail": ""
+ },
+ {
+  "name": "textendash",
+  "detail": ""
+ },
+ {
+  "name": "textgreater",
+  "detail": ""
+ },
+ {
+  "name": "textit",
+  "detail": ""
+ },
+ {
+  "name": "textless",
+  "detail": ""
+ },
+ {
+  "name": "textmd",
+  "detail": ""
+ },
+ {
+  "name": "textnormal",
+  "detail": ""
+ },
+ {
+  "name": "textquotedblleft",
+  "detail": ""
+ },
+ {
+  "name": "textquotedblright",
+  "detail": ""
+ },
+ {
+  "name": "textquoteleft",
+  "detail": ""
+ },
+ {
+  "name": "textquoteright",
+  "detail": ""
+ },
+ {
+  "name": "textregistered",
+  "detail": ""
+ },
+ {
+  "name": "textrm",
+  "detail": ""
+ },
+ {
+  "name": "textsf",
+  "detail": ""
+ },
+ {
+  "name": "textsterling",
+  "detail": ""
+ },
+ {
+  "name": "textstyle",
+  "detail": ""
+ },
+ {
+  "name": "texttt",
+  "detail": ""
+ },
+ {
+  "name": "textunderscore",
+  "detail": ""
+ },
+ {
+  "name": "textup",
+  "detail": ""
+ },
+ {
+  "name": "tfrac",
+  "detail": "行内分数"
+ },
+ {
+  "name": "tg",
+  "detail": ""
+ },
+ {
+  "name": "th",
+  "detail": ""
+ },
+ {
+  "name": "therefore",
+  "detail": ""
+ },
+ {
+  "name": "theta",
+  "detail": "θ"
+ },
+ {
+  "name": "thetasym",
+  "detail": ""
+ },
+ {
+  "name": "thickapprox",
+  "detail": ""
+ },
+ {
+  "name": "thicksim",
+  "detail": ""
+ },
+ {
+  "name": "thickspace",
+  "detail": ""
+ },
+ {
+  "name": "thinspace",
+  "detail": ""
+ },
+ {
+  "name": "tilde",
+  "detail": ""
+ },
+ {
+  "name": "times",
+  "detail": "×"
+ },
+ {
+  "name": "tmspace",
+  "detail": ""
+ },
+ {
+  "name": "to",
+  "detail": ""
+ },
+ {
+  "name": "top",
+  "detail": ""
+ },
+ {
+  "name": "triangle",
+  "detail": ""
+ },
+ {
+  "name": "triangledown",
+  "detail": ""
+ },
+ {
+  "name": "triangleleft",
+  "detail": ""
+ },
+ {
+  "name": "trianglelefteq",
+  "detail": ""
+ },
+ {
+  "name": "triangleq",
+  "detail": ""
+ },
+ {
+  "name": "triangleright",
+  "detail": ""
+ },
+ {
+  "name": "trianglerighteq",
+  "detail": ""
+ },
+ {
+  "name": "tt",
+  "detail": ""
+ },
+ {
+  "name": "twoheadleftarrow",
+  "detail": ""
+ },
+ {
+  "name": "twoheadrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "uArr",
+  "detail": ""
+ },
+ {
+  "name": "uarr",
+  "detail": ""
+ },
+ {
+  "name": "ulcorner",
+  "detail": ""
+ },
+ {
+  "name": "underbar",
+  "detail": ""
+ },
+ {
+  "name": "underbrace",
+  "detail": ""
+ },
+ {
+  "name": "undergroup",
+  "detail": ""
+ },
+ {
+  "name": "underleftarrow",
+  "detail": ""
+ },
+ {
+  "name": "underleftrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "underline",
+  "detail": ""
+ },
+ {
+  "name": "underlinesegment",
+  "detail": ""
+ },
+ {
+  "name": "underrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "underset",
+  "detail": ""
+ },
+ {
+  "name": "unlhd",
+  "detail": ""
+ },
+ {
+  "name": "unrhd",
+  "detail": ""
+ },
+ {
+  "name": "uparrow",
+  "detail": ""
+ },
+ {
+  "name": "updownarrow",
+  "detail": ""
+ },
+ {
+  "name": "upharpoonleft",
+  "detail": ""
+ },
+ {
+  "name": "upharpoonright",
+  "detail": ""
+ },
+ {
+  "name": "uplus",
+  "detail": ""
+ },
+ {
+  "name": "upsilon",
+  "detail": "υ"
+ },
+ {
+  "name": "upuparrows",
+  "detail": ""
+ },
+ {
+  "name": "urcorner",
+  "detail": ""
+ },
+ {
+  "name": "url",
+  "detail": ""
+ },
+ {
+  "name": "utilde",
+  "detail": ""
+ },
+ {
+  "name": "vDash",
+  "detail": ""
+ },
+ {
+  "name": "varDelta",
+  "detail": ""
+ },
+ {
+  "name": "varGamma",
+  "detail": ""
+ },
+ {
+  "name": "varLambda",
+  "detail": ""
+ },
+ {
+  "name": "varOmega",
+  "detail": ""
+ },
+ {
+  "name": "varPhi",
+  "detail": ""
+ },
+ {
+  "name": "varPi",
+  "detail": ""
+ },
+ {
+  "name": "varPsi",
+  "detail": ""
+ },
+ {
+  "name": "varSigma",
+  "detail": ""
+ },
+ {
+  "name": "varTheta",
+  "detail": ""
+ },
+ {
+  "name": "varUpsilon",
+  "detail": ""
+ },
+ {
+  "name": "varXi",
+  "detail": ""
+ },
+ {
+  "name": "varepsilon",
+  "detail": "ε"
+ },
+ {
+  "name": "varinjlim",
+  "detail": ""
+ },
+ {
+  "name": "varkappa",
+  "detail": ""
+ },
+ {
+  "name": "varliminf",
+  "detail": ""
+ },
+ {
+  "name": "varlimsup",
+  "detail": ""
+ },
+ {
+  "name": "varnothing",
+  "detail": ""
+ },
+ {
+  "name": "varphi",
+  "detail": "ϕ"
+ },
+ {
+  "name": "varpi",
+  "detail": "ϖ"
+ },
+ {
+  "name": "varprojlim",
+  "detail": ""
+ },
+ {
+  "name": "varpropto",
+  "detail": ""
+ },
+ {
+  "name": "varrho",
+  "detail": "ϱ"
+ },
+ {
+  "name": "varsigma",
+  "detail": "ς"
+ },
+ {
+  "name": "varsubsetneq",
+  "detail": ""
+ },
+ {
+  "name": "varsubsetneqq",
+  "detail": ""
+ },
+ {
+  "name": "varsupsetneq",
+  "detail": ""
+ },
+ {
+  "name": "varsupsetneqq",
+  "detail": ""
+ },
+ {
+  "name": "vartheta",
+  "detail": "ϑ"
+ },
+ {
+  "name": "vartriangle",
+  "detail": ""
+ },
+ {
+  "name": "vartriangleleft",
+  "detail": ""
+ },
+ {
+  "name": "vartriangleright",
+  "detail": ""
+ },
+ {
+  "name": "varvdots",
+  "detail": ""
+ },
+ {
+  "name": "vcentcolon",
+  "detail": ""
+ },
+ {
+  "name": "vcenter",
+  "detail": ""
+ },
+ {
+  "name": "vdash",
+  "detail": ""
+ },
+ {
+  "name": "vdots",
+  "detail": ""
+ },
+ {
+  "name": "vec",
+  "detail": "向量"
+ },
+ {
+  "name": "vee",
+  "detail": "∨"
+ },
+ {
+  "name": "veebar",
+  "detail": ""
+ },
+ {
+  "name": "verb",
+  "detail": ""
+ },
+ {
+  "name": "vert",
+  "detail": ""
+ },
+ {
+  "name": "vphantom",
+  "detail": ""
+ },
+ {
+  "name": "wedge",
+  "detail": "∧"
+ },
+ {
+  "name": "weierp",
+  "detail": ""
+ },
+ {
+  "name": "widecheck",
+  "detail": ""
+ },
+ {
+  "name": "widehat",
+  "detail": ""
+ },
+ {
+  "name": "widetilde",
+  "detail": ""
+ },
+ {
+  "name": "wp",
+  "detail": ""
+ },
+ {
+  "name": "wr",
+  "detail": ""
+ },
+ {
+  "name": "xLeftarrow",
+  "detail": ""
+ },
+ {
+  "name": "xLeftrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "xRightarrow",
+  "detail": ""
+ },
+ {
+  "name": "xcancel",
+  "detail": ""
+ },
+ {
+  "name": "xdef",
+  "detail": ""
+ },
+ {
+  "name": "xhookleftarrow",
+  "detail": ""
+ },
+ {
+  "name": "xhookrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "xi",
+  "detail": "ξ"
+ },
+ {
+  "name": "xleftarrow",
+  "detail": ""
+ },
+ {
+  "name": "xleftequilibrium",
+  "detail": ""
+ },
+ {
+  "name": "xleftharpoondown",
+  "detail": ""
+ },
+ {
+  "name": "xleftharpoonup",
+  "detail": ""
+ },
+ {
+  "name": "xleftrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "xleftrightharpoons",
+  "detail": ""
+ },
+ {
+  "name": "xlongequal",
+  "detail": ""
+ },
+ {
+  "name": "xmapsto",
+  "detail": ""
+ },
+ {
+  "name": "xrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "xrightequilibrium",
+  "detail": ""
+ },
+ {
+  "name": "xrightharpoondown",
+  "detail": ""
+ },
+ {
+  "name": "xrightharpoonup",
+  "detail": ""
+ },
+ {
+  "name": "xrightleftarrows",
+  "detail": ""
+ },
+ {
+  "name": "xrightleftharpoons",
+  "detail": ""
+ },
+ {
+  "name": "xtofrom",
+  "detail": ""
+ },
+ {
+  "name": "xtwoheadleftarrow",
+  "detail": ""
+ },
+ {
+  "name": "xtwoheadrightarrow",
+  "detail": ""
+ },
+ {
+  "name": "yen",
+  "detail": ""
+ },
+ {
+  "name": "zeta",
+  "detail": "ζ"
+ }
+]
